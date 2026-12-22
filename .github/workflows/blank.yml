@@ -7,6 +7,6 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: demoenv
-       run: echo "this applicaiton deploy under $APP_ENV"
+       run: echo "this applicaiton deploy underR $APP_ENV"
 
 
