@@ -1,0 +1,12 @@
+name: demo_env
+on: workflow_dispatch
+env:
+  APP_ENV : dev
+jobs:
+  build:
+   runs-on: ubuntu-latest
+   steps:
+     - name: demoenv
+       run: echo "this applicaiton deploy under $APP_ENV
+
+
