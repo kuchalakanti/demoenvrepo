@@ -12,4 +12,4 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: demo
-       run: echo "application should deploy ${{ inputs.enviornment }}
+       run: echo "application should deploy ${{ inputs.enviornment }}"
