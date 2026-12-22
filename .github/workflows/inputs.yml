@@ -4,9 +4,13 @@ on:
     inputs:
       enviornment:
         description: 'Enviornment deploy'
-        type: string
+        type: choice
         required: true
         default: dev
+        options:
+          - dev
+          - staging
+          - production
 jobs:
   demoinput:
    runs-on: ubuntu-latest
