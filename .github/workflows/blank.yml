@@ -8,7 +8,11 @@ jobs:
      APP_ENV : UAT
    runs-on: ubuntu-latest
    steps:
-     - name: demoenv
-       run: echo "this applicaiton deploy under $APP_ENV"
+      - name: demoenv
+        env:
+          APP_ENV : TEST
+        run: echo "this applicaiton deploy under $APP_ENV"
+  
+
 
 
