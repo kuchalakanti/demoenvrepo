@@ -1,0 +1,15 @@
+name: inputsdemo
+on: 
+  workflow_dispatch:
+    inputs:
+      enviornment:
+        description: 'Enviornment deploy'
+        type: string
+        required: true
+        default: dev
+jobs:
+  demoinput:
+   runs-on: ubuntu-latest
+   steps:
+     - name: demo
+       run: echo "application should deploy ${{ inputs.enviornment }}
